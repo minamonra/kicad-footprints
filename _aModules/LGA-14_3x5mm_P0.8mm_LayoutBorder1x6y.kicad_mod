@@ -1,0 +1,198 @@
+(footprint "LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "LGA, 14 Pin (http://www.st.com/resource/en/datasheet/lsm303dlhc.pdf)")
+	(tags "LGA NoLead")
+	(property "Reference" "REF**"
+		(at 0 -3.84 0)
+		(layer "F.SilkS")
+		(uuid "ee21f23a-0b8d-4b5a-a1da-257e3f0a94be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y"
+		(at 0 3.45 0)
+		(layer "F.Fab")
+		(uuid "4eeab885-5923-4372-b97f-81c0b9f8ddc9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4c42d5db-0ea1-4117-bd4b-2b7e4113cf21")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6ae620f-e0f5-4807-a846-a006bbf9de62")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "package/no_lead"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "45a89048-3bd8-497f-a289-60a336ec6f87")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0.04 -1.53)
+		(end 0.34 -1.53)
+		(stroke
+			(width 0.02)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f8951b8-d395-4978-8ded-cf6dcb46ccb2")
+	)
+	(fp_poly
+		(pts
+			(xy -1.61 -2.61) (xy -1.85 -2.94) (xy -1.37 -2.94)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "5ca81fa7-31d4-4d57-9960-aea974276fce")
+	)
+	(pad "1" smd roundrect
+		(at -1.17 -2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "74c3d6dd-e473-474a-94e6-8aaf33b29c6a")
+	)
+	(pad "2" smd roundrect
+		(at -1.17 -1.2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "24e69aeb-41ca-44d8-ba11-aec7ef8760ba")
+	)
+	(pad "3" smd roundrect
+		(at -1.17 -0.4)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "3bdc2916-5ea8-47bb-943d-e5e0c329a90a")
+	)
+	(pad "4" smd roundrect
+		(at -1.17 0.4)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "77cef1e6-972f-48be-b88a-45c65f66cf3b")
+	)
+	(pad "5" smd roundrect
+		(at -1.17 1.2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "29323965-d27a-4930-a5de-6bc58b70958b")
+	)
+	(pad "6" smd roundrect
+		(at -1.17 2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "b9ad42e5-21c0-4b46-9551-9ce715a6c099")
+	)
+	(pad "7" smd roundrect
+		(at 0 2.17)
+		(size 0.6 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "3ac7f427-df49-4055-b86f-5b88cb43ea37")
+	)
+	(pad "8" smd roundrect
+		(at 1.178963 2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d5a2c8eb-d71a-4ac2-896a-b79d912e3f7e")
+	)
+	(pad "9" smd roundrect
+		(at 1.178963 1.2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "96b684a7-b7fd-4ec5-8f34-152d5fd89963")
+	)
+	(pad "10" smd roundrect
+		(at 1.178963 0.4)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "08e7cbc5-4dfb-4d90-8aff-81474af473c2")
+	)
+	(pad "11" smd roundrect
+		(at 1.178963 -0.4)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "ae10320c-0132-473e-b87f-f40d5222fed5")
+	)
+	(pad "12" smd roundrect
+		(at 1.178963 -1.2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "57e0436b-ff40-42b9-b1a0-a2ef3736a3b6")
+	)
+	(pad "13" smd roundrect
+		(at 1.178963 -2)
+		(size 1.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "26470d69-6fa6-4c10-8607-d1a5a2cc970e")
+	)
+	(pad "14" smd roundrect
+		(at 0 -2.18)
+		(size 0.6 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9aabaa69-4215-482a-9198-c4281f34adea")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_LGA.3dshapes/LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
